@@ -1,0 +1,15 @@
+cd /Users/aniq/Documents/khach
+
+# Create a .gitignore so the database resets on deploy (fresh seed each time)
+echo "fooddelivery.db" > .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+
+git init
+git add .
+git commit -m "Food Delivery Management System"
+
+# Replace YOUR_USERNAME with your GitHub username
+git remote add origin https://github.com/YOUR_USERNAME/food-delivery-system.git
+git branch -M main
+git push -u origin main
